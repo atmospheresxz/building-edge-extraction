@@ -1,0 +1,2 @@
+aoi_name,candidate_polygons,osm_buildings,intersection_area_m2,union_area_m2,iou,overlap_pct_of_osm
+Gilbert_AZ_example,31,1173,874.3218482938593,340380.46530287433,0.002568660476786992,0.2598192593159239
